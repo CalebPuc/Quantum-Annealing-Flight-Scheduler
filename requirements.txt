@@ -1,0 +1,9 @@
+dimod
+dwave-samplers
+dwave-system
+dwave-networkx
+minorminer
+ortools
+numpy
+matplotlib
+pytest

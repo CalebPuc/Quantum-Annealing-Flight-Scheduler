@@ -1,0 +1,1884 @@
+{
+ "scaling": [
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 84,
+   "exact": 103810,
+   "proven": true,
+   "exact_s": 0.010409436000145433,
+   "greedy": 104950,
+   "annealed": 103810,
+   "sa_s": 0.6776125290000437,
+   "valid": 494,
+   "hits": 101,
+   "reads": 500,
+   "qubits": 45,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 5,
+   "flights": 18,
+   "aircraft": 5,
+   "variables": 90,
+   "couplings": 455,
+   "exact": 162440,
+   "proven": true,
+   "exact_s": 0.016507036000120934,
+   "greedy": 164060,
+   "annealed": 162440,
+   "sa_s": 1.8386023129999103,
+   "valid": 281,
+   "hits": 23,
+   "reads": 500,
+   "qubits": 264,
+   "longest_chain": 5,
+   "late": 0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "flights": 24,
+   "aircraft": 7,
+   "variables": 168,
+   "couplings": 1211,
+   "exact": 199590,
+   "proven": false,
+   "exact_s": 20.0076194090002,
+   "greedy": 209520,
+   "annealed": 199620,
+   "sa_s": 2.631228933000102,
+   "valid": 431,
+   "hits": 0,
+   "reads": 500,
+   "qubits": 780,
+   "longest_chain": 8,
+   "late": 0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 9,
+   "flights": 28,
+   "aircraft": 9,
+   "variables": 252,
+   "couplings": 2286,
+   "exact": 228950,
+   "proven": false,
+   "exact_s": 20.00787696700013,
+   "greedy": 237830,
+   "annealed": 229070,
+   "sa_s": 3.8682691370001976,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": 2178,
+   "longest_chain": 18,
+   "late": 20
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "flights": 30,
+   "aircraft": 11,
+   "variables": 330,
+   "couplings": 3377,
+   "exact": 245640,
+   "proven": false,
+   "exact_s": 20.03332060699995,
+   "greedy": 255750,
+   "annealed": 247320,
+   "sa_s": 5.358698344999993,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": null,
+   "longest_chain": null,
+   "late": 28
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 99,
+   "exact": 97900,
+   "proven": true,
+   "exact_s": 0.005210404999843377,
+   "greedy": 97900,
+   "annealed": 97900,
+   "sa_s": 0.5446441320000304,
+   "valid": 500,
+   "hits": 368,
+   "reads": 500,
+   "qubits": 50,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 5,
+   "flights": 18,
+   "aircraft": 5,
+   "variables": 90,
+   "couplings": 475,
+   "exact": 148810,
+   "proven": true,
+   "exact_s": 0.019287524999981542,
+   "greedy": 154180,
+   "annealed": 148810,
+   "sa_s": 1.2946946979998302,
+   "valid": 434,
+   "hits": 15,
+   "reads": 500,
+   "qubits": 276,
+   "longest_chain": 5,
+   "late": 0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "flights": 22,
+   "aircraft": 7,
+   "variables": 154,
+   "couplings": 1085,
+   "exact": 180610,
+   "proven": true,
+   "exact_s": 0.44317734399987785,
+   "greedy": 184210,
+   "annealed": 180610,
+   "sa_s": 2.3418608090000816,
+   "valid": 500,
+   "hits": 1,
+   "reads": 500,
+   "qubits": 729,
+   "longest_chain": 8,
+   "late": 0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 9,
+   "flights": 26,
+   "aircraft": 9,
+   "variables": 234,
+   "couplings": 2088,
+   "exact": 217590,
+   "proven": false,
+   "exact_s": 20.0087403619998,
+   "greedy": 221160,
+   "annealed": 217650,
+   "sa_s": 3.5956107330000577,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": 1597,
+   "longest_chain": 12,
+   "late": 6
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "flights": 32,
+   "aircraft": 14,
+   "variables": 448,
+   "couplings": 5460,
+   "exact": 270360,
+   "proven": false,
+   "exact_s": 20.020314193999866,
+   "greedy": 274140,
+   "annealed": 271440,
+   "sa_s": 6.744717618000095,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": null,
+   "longest_chain": null,
+   "late": 0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 96,
+   "exact": 109510,
+   "proven": true,
+   "exact_s": 0.00614476900000227,
+   "greedy": 110290,
+   "annealed": 109510,
+   "sa_s": 0.5891316489999099,
+   "valid": 426,
+   "hits": 147,
+   "reads": 500,
+   "qubits": 48,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 5,
+   "flights": 19,
+   "aircraft": 5,
+   "variables": 95,
+   "couplings": 475,
+   "exact": 171370,
+   "proven": true,
+   "exact_s": 0.8583110609999949,
+   "greedy": 172990,
+   "annealed": 171370,
+   "sa_s": 1.912645252999937,
+   "valid": 453,
+   "hits": 16,
+   "reads": 500,
+   "qubits": 265,
+   "longest_chain": 5,
+   "late": 0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "flights": 24,
+   "aircraft": 7,
+   "variables": 168,
+   "couplings": 1232,
+   "exact": 216120,
+   "proven": true,
+   "exact_s": 11.661262607000026,
+   "greedy": 220890,
+   "annealed": 216120,
+   "sa_s": 2.8193705480000517,
+   "valid": 469,
+   "hits": 20,
+   "reads": 500,
+   "qubits": 811,
+   "longest_chain": 9,
+   "late": 12
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 9,
+   "flights": 27,
+   "aircraft": 9,
+   "variables": 243,
+   "couplings": 2115,
+   "exact": 232710,
+   "proven": true,
+   "exact_s": 17.79291875900003,
+   "greedy": 235470,
+   "annealed": 232710,
+   "sa_s": 3.5947415749999436,
+   "valid": 500,
+   "hits": 1,
+   "reads": 500,
+   "qubits": 1768,
+   "longest_chain": 13,
+   "late": 0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "flights": 31,
+   "aircraft": 13,
+   "variables": 403,
+   "couplings": 4615,
+   "exact": 264020,
+   "proven": false,
+   "exact_s": 20.206743340999992,
+   "greedy": 266750,
+   "annealed": 264200,
+   "sa_s": 5.850897019000058,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": null,
+   "longest_chain": null,
+   "late": 0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 96,
+   "exact": 119100,
+   "proven": true,
+   "exact_s": 0.005061860999830969,
+   "greedy": 119100,
+   "annealed": 119100,
+   "sa_s": 0.5100725799998145,
+   "valid": 500,
+   "hits": 496,
+   "reads": 500,
+   "qubits": 48,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 5,
+   "flights": 20,
+   "aircraft": 5,
+   "variables": 100,
+   "couplings": 530,
+   "exact": 189010,
+   "proven": true,
+   "exact_s": 0.01470108200010145,
+   "greedy": 195790,
+   "annealed": 189010,
+   "sa_s": 1.593606464000004,
+   "valid": 167,
+   "hits": 30,
+   "reads": 500,
+   "qubits": 302,
+   "longest_chain": 5,
+   "late": 0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "flights": 27,
+   "aircraft": 7,
+   "variables": 189,
+   "couplings": 1484,
+   "exact": 244300,
+   "proven": true,
+   "exact_s": 13.26805167900011,
+   "greedy": 255130,
+   "annealed": 244300,
+   "sa_s": 3.642846185000053,
+   "valid": 58,
+   "hits": 2,
+   "reads": 500,
+   "qubits": 1052,
+   "longest_chain": 10,
+   "late": 16
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 9,
+   "flights": 31,
+   "aircraft": 9,
+   "variables": 279,
+   "couplings": 2637,
+   "exact": 278900,
+   "proven": true,
+   "exact_s": 2.2192506010001125,
+   "greedy": 286340,
+   "annealed": 278900,
+   "sa_s": 4.694563083000048,
+   "valid": 488,
+   "hits": 1,
+   "reads": 500,
+   "qubits": 2333,
+   "longest_chain": 16,
+   "late": 0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "flights": 31,
+   "aircraft": 9,
+   "variables": 279,
+   "couplings": 2637,
+   "exact": 278900,
+   "proven": true,
+   "exact_s": 2.435168529000066,
+   "greedy": 286340,
+   "annealed": 278900,
+   "sa_s": 5.094257937999828,
+   "valid": 488,
+   "hits": 1,
+   "reads": 500,
+   "qubits": 2226,
+   "longest_chain": 15,
+   "late": 0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 96,
+   "exact": 116890,
+   "proven": true,
+   "exact_s": 0.006684830000040165,
+   "greedy": 118270,
+   "annealed": 116890,
+   "sa_s": 0.5799130249999962,
+   "valid": 449,
+   "hits": 355,
+   "reads": 500,
+   "qubits": 48,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 5,
+   "flights": 19,
+   "aircraft": 5,
+   "variables": 95,
+   "couplings": 480,
+   "exact": 170730,
+   "proven": true,
+   "exact_s": 0.01857711599996037,
+   "greedy": 171930,
+   "annealed": 170730,
+   "sa_s": 1.8328118780000295,
+   "valid": 357,
+   "hits": 51,
+   "reads": 500,
+   "qubits": 285,
+   "longest_chain": 5,
+   "late": 30
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "flights": 24,
+   "aircraft": 7,
+   "variables": 168,
+   "couplings": 1225,
+   "exact": 213020,
+   "proven": true,
+   "exact_s": 0.047184104000052685,
+   "greedy": 216470,
+   "annealed": 213020,
+   "sa_s": 3.2060610450000695,
+   "valid": 426,
+   "hits": 37,
+   "reads": 500,
+   "qubits": 866,
+   "longest_chain": 11,
+   "late": 0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 9,
+   "flights": 28,
+   "aircraft": 9,
+   "variables": 252,
+   "couplings": 2277,
+   "exact": 250770,
+   "proven": true,
+   "exact_s": 0.2286115310000696,
+   "greedy": 253710,
+   "annealed": 250770,
+   "sa_s": 5.818558962000225,
+   "valid": 500,
+   "hits": 2,
+   "reads": 500,
+   "qubits": 1807,
+   "longest_chain": 13,
+   "late": 0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "flights": 31,
+   "aircraft": 12,
+   "variables": 372,
+   "couplings": 4074,
+   "exact": 272280,
+   "proven": true,
+   "exact_s": 0.06833425800004989,
+   "greedy": 277770,
+   "annealed": 272280,
+   "sa_s": 7.16765242800011,
+   "valid": 500,
+   "hits": 1,
+   "reads": 500,
+   "qubits": null,
+   "longest_chain": null,
+   "late": 0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 3,
+   "flights": 12,
+   "aircraft": 3,
+   "variables": 36,
+   "couplings": 99,
+   "exact": 120110,
+   "proven": true,
+   "exact_s": 0.008989159999828189,
+   "greedy": 120110,
+   "annealed": 120110,
+   "sa_s": 0.7114974690000508,
+   "valid": 500,
+   "hits": 500,
+   "reads": 500,
+   "qubits": 50,
+   "longest_chain": 2,
+   "late": 0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 5,
+   "flights": 20,
+   "aircraft": 5,
+   "variables": 100,
+   "couplings": 520,
+   "exact": 178630,
+   "proven": true,
+   "exact_s": 0.699945218000039,
+   "greedy": 181630,
+   "annealed": 178630,
+   "sa_s": 1.5981961580000643,
+   "valid": 201,
+   "hits": 19,
+   "reads": 500,
+   "qubits": 299,
+   "longest_chain": 5,
+   "late": 0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "flights": 27,
+   "aircraft": 7,
+   "variables": 189,
+   "couplings": 1491,
+   "exact": 232320,
+   "proven": true,
+   "exact_s": 0.8770492950000062,
+   "greedy": 239820,
+   "annealed": 232320,
+   "sa_s": 3.4277345399998467,
+   "valid": 152,
+   "hits": 5,
+   "reads": 500,
+   "qubits": 1046,
+   "longest_chain": 10,
+   "late": 20
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 9,
+   "flights": 30,
+   "aircraft": 9,
+   "variables": 270,
+   "couplings": 2538,
+   "exact": 257220,
+   "proven": false,
+   "exact_s": 20.231921621000083,
+   "greedy": 260490,
+   "annealed": 257310,
+   "sa_s": 5.220509769000046,
+   "valid": 499,
+   "hits": 0,
+   "reads": 500,
+   "qubits": 2242,
+   "longest_chain": 17,
+   "late": 0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "flights": 32,
+   "aircraft": 11,
+   "variables": 352,
+   "couplings": 3762,
+   "exact": 275010,
+   "proven": false,
+   "exact_s": 20.128545611999925,
+   "greedy": 276810,
+   "annealed": 275190,
+   "sa_s": 5.6016437390003375,
+   "valid": 500,
+   "hits": 0,
+   "reads": 500,
+   "qubits": null,
+   "longest_chain": null,
+   "late": 0
+  }
+ ],
+ "sweep": [
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 111,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 136,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 170,
+   "reads": 200,
+   "gap": 0.000751540658349592
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 197,
+   "reads": 200,
+   "gap": 0.0012024650533593029
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.005711709003457077
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.01683451074703135
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 80,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0004885197850512668
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.00793844650708353
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.011846604787493886
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.017708842208109532
+  },
+  {
+   "day": [
+    1,
+    16
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.027723497801660946
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0009966225568904807
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.01262388572061357
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 110,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.00011096316023073705
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0003328894806924332
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.003994673768308976
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.004105636928539713
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.012094984465157665
+  },
+  {
+   "day": [
+    3,
+    13
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.03118064802485576
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 1,
+   "reads": 200,
+   "gap": 0.00013881177123820088
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 139,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 145,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 190,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 198,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.006940588561910044
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 4,
+   "reads": 200,
+   "gap": 0.00045451102189231207
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.000113627755472967
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.00045451102189231207
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.004545110218922899
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.007272176350276549
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.01386258616771463
+  },
+  {
+   "day": [
+    5,
+    15
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.02829331111279454
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 19,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 66,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 165,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 190,
+   "reads": 200,
+   "gap": 0.014613180515759217
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 110,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 172,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 197,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 196,
+   "reads": 200,
+   "gap": 0.0005378271782001676
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.005270706346360621
+  },
+  {
+   "day": [
+    9,
+    18
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.01430620294012197
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 7,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 110,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 145,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 171,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 185,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 197,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 195,
+   "reads": 200,
+   "gap": 0.006055769411322798
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 189,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.004627589246364083
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.019832525341560103
+  },
+  {
+   "day": [
+    10,
+    9
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.027434993389158224
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.5,
+   "valid": 1,
+   "reads": 200,
+   "gap": 0.004003099173553792
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.6,
+   "valid": 5,
+   "reads": 200,
+   "gap": 0.0037448347107438273
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 0.8,
+   "valid": 58,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 1.0,
+   "valid": 137,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 1.5,
+   "valid": 180,
+   "reads": 200,
+   "gap": 0.0030991735537189147
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": 7,
+   "strength": 2.0,
+   "valid": 192,
+   "reads": 200,
+   "gap": 0.006069214876033069
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.2,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.3,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.4,
+   "valid": 0,
+   "reads": 200,
+   "gap": null
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.6,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0006545216537581222
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 0.8,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.0014181302498090798
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 1.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.003272608268790167
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 1.5,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.013963128613504905
+  },
+  {
+   "day": [
+    11,
+    13
+   ],
+   "size": null,
+   "strength": 2.0,
+   "valid": 200,
+   "reads": 200,
+   "gap": 0.013526780844332897
+  }
+ ]
+}
