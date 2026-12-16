@@ -2,6 +2,7 @@ import csv
 from itertools import product
 
 import dimod
+import numpy as np
 import pytest
 
 from scheduler import qubo, solvers
@@ -69,3 +70,28 @@ def test_quantum_path_with_mock_hardware():
     p = Problem(p.flights[:4], p.aircraft, {})
     result, raw = solvers.quantum(p, reads=20, sampler=MockDWaveSampler())
     assert result.reads == 20 and len(raw.variables) == len(p.cost)
+
+
+@pytest.mark.parametrize("field", [0.5, 1.5])
+def test_quantum_simulation_matches_exact_physics(field):
+    """Three qubits are few enough to solve the quantum equations exactly."""
+    from dwave.samplers import PathIntegralAnnealingSampler
+    h, J = {0: 0.4, 1: -0.3, 2: 0.1}, {(0, 1): 0.7, (1, 2): -0.5, (0, 2): 0.3}
+    z, x = np.diag([1.0, -1.0]), np.array([[0.0, 1.0], [1.0, 0.0]])
+
+    def op(m, i):
+        return np.kron(np.kron(*(m if k == i else np.eye(2) for k in (0, 1))),
+                       m if i == 2 else np.eye(2))
+
+    H = (sum(v * op(z, i) for i, v in h.items())
+         + sum(v * op(z, i) @ op(z, j) for (i, j), v in J.items())
+         - field * sum(op(x, i) for i in range(3)))
+    energy, states = np.linalg.eigh(H)
+    prob = states**2 @ np.exp(-energy)
+    exact = [prob @ np.diag(op(z, i)) / prob.sum() for i in range(3)]
+
+    ss = PathIntegralAnnealingSampler().sample_ising(
+        h, J, num_reads=20000, seed=1, beta_schedule_type="custom",
+        Hp_field=[1.0], Hd_field=[field], num_sweeps_per_beta=200)
+    col = [list(ss.variables).index(i) for i in range(3)]
+    assert ss.record.sample[:, col].mean(axis=0) == pytest.approx(exact, abs=0.03)

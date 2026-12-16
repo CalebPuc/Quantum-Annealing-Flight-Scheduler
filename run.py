@@ -3,6 +3,7 @@
     python run.py                                  # simulated annealing, 18 Sept 2013
     python run.py --date 11-13 --aircraft 5        # smaller problem: 5 busiest aircraft
     python run.py --ground N767UW                  # an aircraft breaks down
+    python run.py --solver sqa --aircraft 5        # simulated quantum annealing (slow)
     python run.py --solver qpu --aircraft 3        # real D-Wave hardware (needs `dwave setup`)
 """
 import argparse
@@ -20,8 +21,8 @@ def main():
     p.add_argument("--date", default="09-18", help="MM-DD in 2013")
     p.add_argument("--aircraft", type=int, help="keep only the N busiest aircraft")
     p.add_argument("--ground", nargs="+", default=[], metavar="TAIL")
-    p.add_argument("--solver", choices=["sim", "qpu", "hybrid"], default="sim")
-    p.add_argument("--reads", type=int, default=500)
+    p.add_argument("--solver", choices=["sim", "sqa", "qpu", "hybrid"], default="sim")
+    p.add_argument("--reads", type=int, help="default 500, or 100 for sqa")
     p.add_argument("--strength", type=float, default=0.8, help="penalty strength")
     o = p.parse_args()
 
@@ -32,15 +33,17 @@ def main():
     print(f"{len(prob.flights)} flights, {len(prob.aircraft)} aircraft, "
           f"{len(prob.cost)} QUBO variables\n")
     if o.solver == "qpu":
-        res, raw = solvers.quantum(prob, o.reads, strength=o.strength)
+        res, raw = solvers.quantum(prob, o.reads or 500, strength=o.strength)
         path = Path("results") / f"qpu_{o.date}_{time.strftime('%Y%m%dT%H%M%S')}.json"
         path.parent.mkdir(exist_ok=True)
         path.write_text(json.dumps(raw.to_serializable(), default=str))
         print(f"Raw hardware data saved to {path}")
+    elif o.solver == "sqa":
+        res = solvers.simulated_quantum(prob, o.reads or 100, strength=o.strength)
     elif o.solver == "hybrid":
         res = solvers.hybrid(prob, o.strength)
     else:
-        res = solvers.simulated(prob, o.reads, strength=o.strength)
+        res = solvers.simulated(prob, o.reads or 500, strength=o.strength)
 
     ref, greedy = solvers.exact(prob), solvers.greedy(prob)
     rows = [("Greedy", greedy), ("CP-SAT" + (" (proven optimal)" if ref.proven else ""), ref),

@@ -30,9 +30,32 @@ today's annealing hardware.
 
   ![Scaling](results/scaling.png)
 
-**Not done yet:** these results use *simulated* annealing, a classical algorithm. The
-D-Wave code path is written and tested against D-Wave's mock sampler, but has not been
-run on a real quantum computer.
+The results above use *simulated* annealing, a classical algorithm.
+
+### Adding a quantum simulation
+
+The same flights were also solved with *simulated quantum annealing* (path-integral Monte
+Carlo). It runs on an ordinary computer but models qubits in a transverse field, the
+effect a quantum annealer relies on. A test checks the simulator against the exact
+quantum solution for three qubits.
+
+![Simulated against simulated quantum annealing](results/annealers.png)
+
+With equal reads and sweeps (100 and 1,000) on 24 problems:
+
+- **Valid reads were cheaper with the quantum simulation**: typically 1.7% above the
+  reference for the whole fleet, against 2.3%. Its best schedule was better on 8 problems,
+  equal on 13 and worse on 3.
+- **But fewer of its reads were valid**: a median of 94% against 100% for the whole fleet.
+- **And it ran 57 to 206 times slower.** Simulated annealing with more reads and sweeps
+  (500 and 2,000) took about 7 seconds at most, and matched or beat it on all 24.
+
+So this is no evidence of quantum speedup. The simulation reproduces equilibrium quantum
+behavior, not the real-time dynamics or noise of a physical chip, and its run time says
+nothing about how fast hardware would be.
+
+**Not done yet:** the D-Wave hardware path is written and tested against D-Wave's mock
+sampler, but has not been run on a real quantum computer.
 
 ## Formulation
 
@@ -59,8 +82,10 @@ Every annealing read is scored against the original problem, never by QUBO energ
 pip install -r requirements.txt
 python run.py                       # schedule 18 Sept 2013
 python run.py --ground N767UW       # an aircraft breaks down; cover its flights
+python run.py --solver sqa --aircraft 5   # simulated quantum annealing (slow)
 python -m pytest                    # tests
 python benchmark.py                 # regenerate all results (about 15 min)
+python compare_annealers.py         # simulated vs simulated quantum (about 30 min)
 ```
 
 On real hardware, with D-Wave Leap API access:
@@ -90,14 +115,17 @@ The timing rules do hold up: they accept the schedule the airline really flew on
 
 **Limits:** crews, maintenance and gates are ignored. The optimizer sees delays between
 pairs of flights; knock-on delay across a whole day is simulated afterwards as a check.
-The default penalty (0.8) was chosen on the same days used in the benchmark.
+The default penalty (0.8) was chosen on the same days used in the benchmark. The quantum
+simulation's own settings were tuned on a separate day (12 June 2013).
 
 ## Layout
 
 ```
 scheduler/problem.py    data loading, costs, scoring
 scheduler/qubo.py       QUBO construction and decoding
-scheduler/solvers.py    simulated, QPU and hybrid annealing; CP-SAT; greedy
-run.py  benchmark.py    command line and experiments
+scheduler/solvers.py    simulated, simulated quantum, QPU and hybrid annealing;
+                        CP-SAT; greedy
+run.py                  command line
+benchmark.py  compare_annealers.py    experiments
 tests/                  includes a brute-force check of the QUBO on small cases
 ```

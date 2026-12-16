@@ -1,6 +1,9 @@
-"""Annealers (simulated, D-Wave QPU, D-Wave hybrid) and two classical baselines."""
+"""Annealers (simulated, simulated quantum, D-Wave QPU, D-Wave hybrid) and two
+classical baselines."""
 import time
 from dataclasses import dataclass
+
+import numpy as np
 
 from . import qubo
 from .problem import DELAY_COST
@@ -38,6 +41,31 @@ def simulated(problem, reads=500, sweeps=2000, strength=1.0, seed=0):
     bqm = qubo.build(problem, strength)
     t = time.perf_counter()
     ss = SimulatedAnnealingSampler().sample(bqm, num_reads=reads, num_sweeps=sweeps, seed=seed)
+    return rate(problem, ss, time.perf_counter() - t)
+
+
+def simulated_quantum(problem, reads=100, sweeps=1000, strength=0.8, seed=0,
+                      beta=20.0, gamma=0.5):
+    """Simulated *quantum* annealing: path-integral Monte Carlo on an ordinary computer.
+
+    Models qubits in a transverse field, the quantum term that lets them flip. As on a
+    quantum annealer, temperature stays fixed while that field ramps from full to zero
+    and the problem ramps from zero to full. It reproduces the equilibrium behavior of
+    the quantum system, not its exact real-time dynamics, and has no hardware noise.
+
+    beta (inverse temperature) and gamma (starting field) are relative to the largest
+    coupling. They were tuned on 12 June 2013, which is not a benchmark day.
+    """
+    from dwave.samplers import PathIntegralAnnealingSampler
+    bqm = qubo.build(problem, strength).change_vartype("SPIN", inplace=False)
+    # Same scaling idea as D-Wave hardware: fields may be 4x larger than couplings.
+    scale = max(max(map(abs, bqm.quadratic.values())), max(map(abs, bqm.linear.values())) / 4)
+    u = np.linspace(0, 1, sweeps)
+    t = time.perf_counter()
+    ss = PathIntegralAnnealingSampler().sample(
+        bqm, num_reads=reads, seed=seed, beta_schedule_type="custom", num_sweeps_per_beta=1,
+        Hp_field=beta * u / scale, Hd_field=beta * gamma * (1 - u))
+    ss = ss.change_vartype("BINARY", inplace=False)
     return rate(problem, ss, time.perf_counter() - t)
 
 
